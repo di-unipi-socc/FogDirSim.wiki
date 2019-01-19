@@ -12,7 +12,7 @@ In the simulator, the _myapp_ is saved as a document in the _myapps_ collection.
 
 # Database structure
 ### _application_ collection
-```json
+```
 {
     creationDate: unixtime,
     lastupdateTime: unixtime,
