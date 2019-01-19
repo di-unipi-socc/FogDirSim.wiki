@@ -46,7 +46,9 @@ This page is written in order to keep track of MongoDB collections. The collecti
     },
     cpuUsage: 0,
     memoryUsage: 0
-}```
+}
+```
+
 ### _myapps_ collection
 ```
     {
