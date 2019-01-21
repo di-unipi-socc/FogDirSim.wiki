@@ -64,7 +64,7 @@ This page is written in order to keep track of MongoDB collections. The collecti
 ```
     {   
         "myappId": "0123abc",
-        "status": "DEPLOY",
+        "status": "deploy"/"start"/"stop",
         "devices": [
                     {
                         "deviceId": "DEVICE_TO_INSTALL",
