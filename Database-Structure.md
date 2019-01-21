@@ -43,50 +43,85 @@ This page is written in order to keep track of MongoDB collections. The collecti
 
 
 ### _application_ collection
-```{
-    creationDate: unixtime,
-    lastupdateTime: unixtime,
-    descriptorSchemaVersion: "2.0",
-    info: {
-        name: "NettestApp2"
-        description: "to address different ports used by different apps "
-        version: "1"
-        author-link: "http://www.cisco.com"
-        author-name: "Cisco Systems"
+```
+{
+  "_id": ObjectId("5c45f35ba74f818de8377236"),
+  "icon": {
+    "caption": "icon",
+    "href": null
+  },
+  "images": [
+    
+  ],
+  "packages": [
+    {
+      "href": "api/v1/appmgr/localapps/-1:1/packages/e0c9d17e-05a5-4253-a0c9-55e8a6da12c6"
+    }
+  ],
+  "creationDate": 1548088155,
+  "lastUpdatedDate": 1548088155,
+  "descriptor": {
+    "descriptor-schema-version": "2.0",
+    "info": {
+      "name": "NettestApp2",
+      "description": "to address different ports used by different apps ",
+      "version": "1",
+      "author-link": "http://www.cisco.com",
+      "author-name": "Cisco Systems"
     },
-    app: {
-        type: "lxc", 
-        kernel-version: "3.8",
-        cpuarch: "x86_64",
-        resources:{
-            profile: "c1.small"
-            network: {
-                interface-name: "eth0",
-                ports:{
-                    tcp: [9000]
-                    udp: [12000]
-                }     
-        }  
-    },
-    signed: false,
-    appid: 123456,
-    version: "1",
-    name: "NettestApp2",
-    description:  "to address different ports used by different apps",
-    apptype: "lxc",
-    published: false,
-    resources: {
-        profile: "c1.small",
-        network:{
-            interface-name: "eth0",
-            ports:{
-                tcp: [9000]
-                udp: [12000]
-            }     
-        }
-    },
-    cpuUsage: 0,
-    memoryUsage: 0
+    "app": {
+      "type": "lxc",
+      "kernel-version": "3.8",
+      "cpuarch": "x86_64",
+      "resources": {
+        "profile": "c1.small",
+        "network": [
+          {
+            "interface-name": "eth0",
+            "ports": {
+              "tcp": [
+                9000
+              ],
+              "udp": [
+                12000
+              ]
+            }
+          }
+        ]
+      },
+      "startup": {
+        "rootfs": "app.ext2",
+        "target": "/sbin/init"
+      }
+    }
+  },
+  "signed": false,
+  "localAppId": "5c45f35ba74f818de8377236",
+  "version": "1",
+  "name": "NettestApp2",
+  "description": {
+    "contentType": "text",
+    "content": "to address different ports used by different apps "
+  },
+  "releaseNotes": {
+    "contentType": "text"
+  },
+  "appType": "lxc",
+  "categories": [
+    
+  ],
+  "vendor": "",
+  "published": true,
+  "services": [
+    
+  ],
+  "profileNeeded": "c1.small",
+  "cpuUsage": 0,
+  "memoryUsage": 0,
+  "classification": "APP",
+  "properties": [
+    
+  ]
 }
 ```
 
