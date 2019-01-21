@@ -1,6 +1,47 @@
 This page is written in order to keep track of MongoDB collections. The collection structure is described in order to permit an easily access to the SimThread module, responsible for performing the simulation sampling.
 
 # Database structure
+### _devices_ collection
+```
+    {
+        "username": "admin",
+        "password": "admin123",
+        "usedCPU": 0,
+        "usedMEM": 0,
+        "installedApps": [ {"appid": myappid, "profile": profile} ],
+        "alive": True,
+        "tags": ["LeftSide", "Yellow"],
+        "ipAddress": "10.10.20.51",
+        "port": 8443,
+        "deviceId": 1,
+        "totalCPU": 1000,
+        "totalMEM": 128,
+        "totalVCPU": 2,
+        "maxVCPUPerApp": 2,
+        "chaos_down_prob": 0.4,
+        "chaos_revive_prob": 0.2,
+        "distributions": { 
+            "CPU": [
+                {
+                    "timeStart": 0,
+                    "timeEnd": 24,
+                    "mean": 90,
+                    "deviation": 10
+                }
+            ],
+            "MEM": [
+                {
+                    "timeStart": 0,
+                    "timeEnd": 24,
+                    "mean": 110,
+                    "deviation": 2
+                }
+            ]
+        }
+    }
+```
+
+
 ### _application_ collection
 ```{
     creationDate: unixtime,
