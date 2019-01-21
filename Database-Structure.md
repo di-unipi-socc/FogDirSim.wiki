@@ -98,6 +98,7 @@ This page is written in order to keep track of MongoDB collections. The collecti
   "signed": false,
   "localAppId": "5c45f35ba74f818de8377236",
   "version": "1",
+  "sourceAppName": "5c45f35ba74f818de8377236:1",
   "name": "NettestApp2",
   "description": {
     "contentType": "text",
