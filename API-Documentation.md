@@ -1,5 +1,4 @@
-## Available API (in progress)
-All the API not reported here, are not available yet.
+## Available API 
 
 ###### Authentication
  - `POST /api/v1/appmgr/tokenservice` To create a new token
